@@ -1,0 +1,48 @@
+{
+  "request": {
+    "requests": [
+      {
+        "language": "fr-CA",
+        "role": "main",
+        "fallbacks": [
+          "fr"
+        ]
+      },
+      {
+        "language": "fr",
+        "role": "description",
+        "fallbacks": [
+          "en"
+        ]
+      }
+    ],
+    "tracks": [
+      {
+        "id": "f",
+        "language": "fr",
+        "role": "main"
+      },
+      {
+        "id": "e",
+        "language": "en",
+        "role": "main"
+      }
+    ]
+  },
+  "result": {
+    "selections": [
+      {
+        "language": "fr-CA",
+        "role": "main",
+        "track": "f",
+        "via": "fr"
+      },
+      {
+        "language": "fr",
+        "role": "description",
+        "track": null,
+        "via": null
+      }
+    ]
+  }
+}
